@@ -90,7 +90,7 @@ function llmsTxt(siteUrl: string) {
     `- [Sitemap](${siteUrl}/sitemap.xml)`,
     '',
   ];
-  return lines.filter((line) => line !== false).join('\n');
+  return lines.join("\n");
 }
 
 function noscriptContent() {
