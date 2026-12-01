@@ -9,6 +9,7 @@ import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import { createPortal } from 'react-dom';
 import { roomName, stayloom } from '../config/stayloom';
 import { Photo } from '../components/Photo';
+import { PhotoPreview } from './PhotoPreview';
 import { AGE_CONFIRMATION_TEXT, detailsBlocker, stayBlocker } from './blockers';
 import { bookingStore, useBookingStore, type FlowState } from './bookingStore';
 import { DateField } from './DateField';
@@ -125,6 +126,7 @@ function RoomChoices({ flow }: { flow: FlowState }) {
               <label className={isSelected ? 'choice is-selected' : 'choice'}>
                 <input checked={isSelected} name="stay-room" type="radio" value={room.id} onChange={() => bookingStore.select(room.id)} />
                 <Photo alt={name} className="choice-photo" src={room.image} tone={index % 2 ? 'clay' : 'sand'} />
+                <PhotoPreview name={name} photos={[room.image, ...(room.gallery ?? [])].filter((src): src is string => Boolean(src))} />
                 <span className="choice-body">
                   <strong>{name}</strong>
                   <span>Up to {rules.maxGuestsPerRoom} guests</span>
@@ -145,7 +147,10 @@ function FlatChoice({ flow }: { flow: FlowState }) {
 
   return (
     <section aria-labelledby="flow-flat-title" className="flow-flat">
-      <Photo alt={flat.name} className="flow-flat-photo" src={flat.image} tone="olive" />
+      <div className="flow-flat-media">
+        <Photo alt={flat.name} className="flow-flat-photo" src={flat.image} tone="olive" />
+        <PhotoPreview name={flat.name} photos={[flat.image].filter((src): src is string => Boolean(src))} />
+      </div>
       <div>
         <p className="overline">For your group of {flow.stay.guests}</p>
         <h3 id="flow-flat-title">{flat.name}</h3>
@@ -314,7 +319,7 @@ function DetailsStep({ flow }: { flow: FlowState }) {
           {show('phone') && <span className="field-error">{show('phone')}</span>}
         </label>
         <label className={show('email') ? 'field has-error' : 'field'}>
-          <span className="field-label">Email address</span>
+          <span className="field-label">Email address <small className="field-optional">(optional)</small></span>
           <input
             aria-invalid={Boolean(show('email'))}
             autoComplete="email"

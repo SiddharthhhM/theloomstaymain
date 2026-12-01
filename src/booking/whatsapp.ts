@@ -64,7 +64,7 @@ export function buildEnquiryMessage(summary: EnquirySummary) {
     '',
     `Name: ${summary.name.trim()}`,
     `Mobile: ${summary.phone}`,
-    `Email: ${summary.email.trim()}`,
+    ...(summary.email.trim() ? [`Email: ${summary.email.trim()}`] : []),
     ...(summary.notes?.trim() ? [`Notes: ${summary.notes.trim()}`] : []),
     '',
     summary.ageConfirmationText,

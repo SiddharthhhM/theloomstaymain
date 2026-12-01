@@ -103,6 +103,22 @@ export const stayloom = {
     action: 'For bookings & enquiries, WhatsApp or call',
   },
 
+  /**
+   * Special offers shown just under the hero. No prices or percentages are
+   * invented here — edit the wording once the real offers are decided.
+   * Set `enabled: false` to hide the whole section.
+   */
+  offers: {
+    enabled: true,
+    overline: 'Special offers',
+    title: 'Little reasons to stay a little longer.',
+    items: [
+      { tag: 'Longer stays', title: 'Stay more, spend less', text: 'Planning more than a couple of nights? Ask us about our rates for longer stays.' },
+      { tag: 'Weekdays', title: 'Quiet weekday escapes', text: 'Slower days, fewer crowds. Ask about weekday rates for your dates.' },
+      { tag: 'Groups', title: 'The flat for your people', text: 'Three or four travelling together? The flat is made for you. Ask about group rates.' },
+    ] as { tag: string; title: string; text: string }[],
+  },
+
   /** Guest-capacity rules from the brief. The booking engine reads these; do not hard-code them elsewhere. */
   capacity: {
     totalRooms: 6,

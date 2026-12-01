@@ -83,15 +83,16 @@ describe('guest details and 18+', () => {
   it('validates name, 10-digit mobile and email', () => {
     expect(validateGuest(goodGuest)).toEqual({});
     expect(Object.keys(validateGuest({ name: '', phone: '123', email: 'nope', notes: '' })).sort()).toEqual(['email', 'name', 'phone']);
+    expect(validateGuest({ ...goodGuest, email: '' })).toEqual({});
     expect(cleanPhone('+91 98765-43210')).toBe('9876543210');
   });
 
   it('cannot send until every field is valid and 18+ is ticked', () => {
     bookingStore.open({ selection: 'room-02', stay: { guests: 2, arrival: inDays(3), departure: inDays(6) } });
     expect(detailsBlocker(bookingStore.get())).toMatch(/full name/);
-    bookingStore.setGuest({ ...goodGuest, email: '' });
+    bookingStore.setGuest({ ...goodGuest, email: 'not-an-email' });
     expect(detailsBlocker(bookingStore.get())).toMatch(/email/);
-    bookingStore.setGuest({ email: goodGuest.email });
+    bookingStore.setGuest({ email: '' });
     expect(detailsBlocker(bookingStore.get())).toMatch(/18 years/);
     bookingStore.setAgeConfirmed(true);
     expect(detailsBlocker(bookingStore.get())).toBeNull();
@@ -115,6 +116,10 @@ describe('WhatsApp handoff', () => {
     expect(message).toContain('(2 nights)');
     expect(message).toContain('Email: asha@example.com');
     expect(message).toContain('18 years of age or older');
+  });
+
+  it('leaves the email line out when no email was given', () => {
+    expect(buildEnquiryMessage({ ...summary, email: '', stayName: 'Room 02', kind: 'room', guests: 2 })).not.toContain('Email:');
   });
 
   it('identifies the flat booking for 3–4 guests', () => {

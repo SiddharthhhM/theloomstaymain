@@ -64,6 +64,38 @@ export function Hero() {
   );
 }
 
+export function Offers() {
+  const { offers, contact, brand } = stayloom;
+
+  if (!offers.enabled || offers.items.length === 0) return null;
+
+  return (
+    <section aria-labelledby="offers-title" className="offers" id="offers">
+      <div className="section-head reveal">
+        <p className="overline">{offers.overline}</p>
+        <h2 id="offers-title">{offers.title}</h2>
+      </div>
+      <ul className="offers-grid">
+        {offers.items.map((offer) => (
+          <li className="offer-card reveal" key={offer.title}>
+            <span className="offer-tag">{offer.tag}</span>
+            <h3>{offer.title}</h3>
+            <p>{offer.text}</p>
+            <a
+              className="offer-link"
+              href={createWhatsAppLink(`Hi ${brand.name}, I'd like to know more about your offer: ${offer.title}.`, contact.whatsapp)}
+              rel="noreferrer"
+              target="_blank"
+            >
+              Ask about this offer <span aria-hidden="true">→</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
 export function Intro() {
   return (
     <section aria-labelledby="intro-title" className="intro texture-plaster">

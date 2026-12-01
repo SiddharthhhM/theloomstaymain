@@ -26,8 +26,8 @@ export function validateGuest(guest: GuestDetails): FieldErrors {
 
   if (guest.phone.length !== 10) errors.phone = 'Enter a 10-digit mobile number.';
 
-  if (!guest.email.trim()) errors.email = 'Enter an email address.';
-  else if (!emailPattern.test(guest.email.trim())) errors.email = 'Enter a valid email address.';
+  // Email is optional — only check its shape when the guest has typed one.
+  if (guest.email.trim() && !emailPattern.test(guest.email.trim())) errors.email = 'Enter a valid email address.';
 
   return errors;
 }
