@@ -485,6 +485,18 @@ export function SiteNotice() {
           {contact.phone ?? 'WhatsApp'}
         </a>
       </p>
+      <div aria-hidden="false" className="site-notice-marquee">
+        <span className="site-notice-track">
+          {[0, 1].map((copy) => (
+            <span aria-hidden={copy === 1} className="site-notice-item" key={copy}>
+              {notice.action}{' '}
+              <a href={whatsapp} rel="noreferrer" tabIndex={copy === 1 ? -1 : undefined} target="_blank">
+                {contact.phone ?? 'WhatsApp'}
+              </a>
+            </span>
+          ))}
+        </span>
+      </div>
       <span className="site-notice-links">
         <a href={whatsapp} rel="noreferrer" target="_blank">
           WhatsApp
