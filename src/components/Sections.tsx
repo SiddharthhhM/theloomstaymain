@@ -103,7 +103,7 @@ export function Intro() {
       <div className="intro-inner reveal">
         <LogoMark className="intro-mark" />
         <h2 id="intro-title">
-          Not a hotel. Not quite home.
+          Sleep soft. Live cozy. Stay Loom.
           <br />
           <em>Somewhere softly in between.</em>
         </h2>
