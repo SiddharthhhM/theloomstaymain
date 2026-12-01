@@ -28,18 +28,14 @@
     <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
-    <link rel="preload" as="image" href="/images/hero-bedroom.jpg" fetchpriority="high" />
+    <link rel="preload" as="image" href="/images/hero-bedroom.webp" type="image/webp" fetchpriority="high" />
+    <link rel="preload" as="image" href="/images/hero-texture.webp" type="image/webp" />
 
     <script type="application/ld+json">%JSON_LD%</script>
   </head>
   <body>
     <div id="root"></div>
-    <noscript>
-      <p style="padding:2rem;font-family:Georgia,serif">
-        The Loom Stay — a boutique homestay in Sector 112, Noida. Please enable JavaScript to see our rooms, or WhatsApp / call
-        +91 93150 90915 to book.
-      </p>
-    </noscript>
+    %NOSCRIPT_CONTENT%
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

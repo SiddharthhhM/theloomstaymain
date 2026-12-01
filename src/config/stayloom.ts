@@ -163,9 +163,9 @@ export const stayloom = {
 
   /** Hero and About photographs. PENDING until supplied. */
   photos: {
-    hero: '/images/hero-bedroom.jpg' as Pending<string>,
+    hero: '/images/hero-bedroom.webp' as Pending<string>,
     /** Pattern shown softly blurred behind the hero. */
-    heroBackground: '/images/hero-texture.jpg' as Pending<string>,
+    heroBackground: '/images/hero-texture.webp' as Pending<string>,
     about: '/images/rooms/room-01-2.webp' as Pending<string>,
   },
 
