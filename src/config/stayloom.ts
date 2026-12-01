@@ -63,7 +63,7 @@ export const stayloom = {
      * own contact picker (wa.me/?text=…) so the flow can still be tested end to end.
      */
     whatsapp: '919315090915' as Pending<string>,
-    email: 'andyshukla101@gmail.com' as Pending<string>,
+    email: 'loomstay01@gmail.com' as Pending<string>,
     phone: '+91 93150 90915' as Pending<string>,
     address: 'SK-A-30E, Sector 112, Noida, Uttar Pradesh 201305' as Pending<string>,
     /** Google Maps link for the property. */
