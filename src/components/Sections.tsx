@@ -322,9 +322,17 @@ export function Founder() {
           <p className="founder-role">{founder.role}</p>
           <span aria-hidden="true" className="founder-rule" />
           <blockquote className="founder-question">“{founder.question}”</blockquote>
-          {founder.paragraphs.map((paragraph) => (
-            <p key={paragraph}>{paragraph}</p>
-          ))}
+          {founder.paragraphs.map((paragraph) => {
+            const at = paragraph.indexOf(founder.highlight);
+            if (at === -1) return <p key={paragraph}>{paragraph}</p>;
+            return (
+              <p key={paragraph}>
+                {paragraph.slice(0, at)}
+                <mark className="founder-highlight">{founder.highlight}</mark>
+                {paragraph.slice(at + founder.highlight.length)}
+              </p>
+            );
+          })}
           <a
             className="btn btn-primary"
             href={createWhatsAppLink(`Hi ${firstName}, I'd like to know more about ${brand.name}.`, contact.whatsapp)}

@@ -3614,3 +3614,10 @@ details[open] .faq-icon::after {
     width: 100%;
   }
 }
+
+.founder-highlight {
+  background: linear-gradient(transparent 58%, rgba(169, 87, 61, 0.28) 58%);
+  color: var(--charcoal, #39382F);
+  font-weight: 700;
+  padding: 0 2px;
+}

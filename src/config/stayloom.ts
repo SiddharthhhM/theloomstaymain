@@ -103,16 +103,17 @@ export const stayloom = {
    */
   founder: {
     enabled: true,
-    name: 'Avik Shukla',
+    name: 'Anurag Shukla',
     role: 'Founder and host',
-    photo: '/images/founder-avik.webp' as Pending<string>,
+    photo: '/images/founder.webp' as Pending<string>,
     overline: 'Meet the founder',
     question: 'Not just another pretty stay, but a thoughtfully hosted home designed by putting ourselves in a traveler’s shoes.',
     paragraphs: [
       'It all began with one question: what is the best way to make someone feel at home, when they are far from home? Our answer is simple: warm light, soft corners and a little care in the small things, so that from the moment you arrive you can put your bag down and let your shoulders drop.',
       'We want every guest to feel comfortable and as relaxed as they can be — like you have come home, not just checked in.',
     ],
-    cta: 'Chat with Avik on WhatsApp',
+    highlight: 'Our answer is simple',
+    cta: 'Chat with Anurag on WhatsApp',
   },
 
   notice: {
