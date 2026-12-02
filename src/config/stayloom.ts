@@ -190,7 +190,7 @@ export const stayloom = {
 
   gallery: [
     { image: '/images/rooms/room-02-1.webp', label: 'Room 02 — a deep blue feature wall above the bed', shape: 'arch', focus: '50% 55%' },
-    { image: '/images/gallery/common-space.webp', label: 'The shared lounge', shape: 'wide', focus: '50% 72%' },
+    { image: '/images/gallery/common-space.webp', label: 'The shared lounge', shape: 'wide', focus: '50% 74%' },
     { image: '/images/rooms/room-01-3.webp', label: 'Warm lantern light by the desk', shape: 'round', focus: '22% 58%' },
     { image: '/images/rooms/room-01-2.webp', label: 'Room 01 — a woven wall hanging by the bed', shape: 'tall', focus: '70% 50%' },
     { image: '/images/rooms/room-01-1.webp', label: 'Room 01 — patterned headboard and cushions', shape: 'square', focus: '50% 62%' },
