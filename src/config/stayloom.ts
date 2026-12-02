@@ -105,7 +105,7 @@ export const stayloom = {
     enabled: true,
     name: 'Avik Shukla',
     role: 'Founder and host',
-    photo: null as Pending<string>,
+    photo: '/images/founder-avik.webp' as Pending<string>,
     overline: 'Meet the founder',
     question: 'What is the best way to make someone feel at home, when they are far from home?',
     paragraphs: [
