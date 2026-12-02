@@ -101,7 +101,7 @@ export function Intro() {
     <section aria-labelledby="intro-title" className="intro texture-plaster">
       <Leaves className="intro-leaves" />
       <div className="intro-inner reveal">
-        <LogoMark className="intro-mark" />
+        <LogoMark className="intro-mark" light />
         <h2 id="intro-title">
           Sleep soft. Live cozy. Stay Loom.
           <br />
@@ -324,7 +324,7 @@ export function Founder() {
           <blockquote className="founder-question">“{founder.question}”</blockquote>
           {founder.paragraphs.map((paragraph) => {
             const at = paragraph.indexOf(founder.highlight);
-            if (at === -1) return <p key={paragraph}>{paragraph}</p>;
+            if (!founder.highlight || at === -1) return <p key={paragraph}>{paragraph}</p>;
             return (
               <p key={paragraph}>
                 {paragraph.slice(0, at)}

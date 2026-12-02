@@ -109,10 +109,10 @@ export const stayloom = {
     overline: 'Meet the founder',
     question: 'Not just another pretty stay, but a thoughtfully hosted home designed by putting ourselves in a traveler’s shoes.',
     paragraphs: [
-      'It all began with one question: what is the best way to make someone feel at home, when they are far from home? Our answer is simple: warm light, soft corners and a little care in the small things, so that from the moment you arrive you can put your bag down and let your shoulders drop.',
+      'It all began with one question: how do you make someone feel at home, when they are far from home? Our answer is warm light, soft corners and a little care in the small things. Slow down, breathe easy and simply relax.',
       'We want every guest to feel comfortable and as relaxed as they can be — like you have come home, not just checked in.',
     ],
-    highlight: 'Our answer is simple',
+    highlight: '',
     cta: 'Chat with Anurag on WhatsApp',
   },
 

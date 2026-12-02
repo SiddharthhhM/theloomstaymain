@@ -3621,3 +3621,37 @@ details[open] .faq-icon::after {
   font-weight: 700;
   padding: 0 2px;
 }
+
+/* Brand mark image (single-line house) */
+.logo-mark {
+  width: auto;
+  height: 46px;
+  flex: none;
+}
+
+.intro-mark {
+  width: auto;
+  height: 64px;
+}
+
+@media (max-width: 700px) {
+  .logo-mark {
+    width: auto;
+    height: 38px;
+  }
+
+  .intro-mark {
+    height: 56px;
+  }
+}
+
+@media (max-width: 420px) {
+  .logo-mark {
+    width: auto;
+    height: 34px;
+  }
+
+  .intro-mark {
+    height: 52px;
+  }
+}
