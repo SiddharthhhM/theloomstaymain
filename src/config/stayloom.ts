@@ -97,6 +97,24 @@ export const stayloom = {
    * "Site under construction" notice shown above the header.
    * Set `enabled: false` once the website is finished.
    */
+  /**
+   * Founder note, shown under the About section. Set `photo` to a path under /public
+   * (a portrait, roughly 4:5) once it is available — until then a monogram is shown.
+   */
+  founder: {
+    enabled: true,
+    name: 'Avik Shukla',
+    role: 'Founder and host',
+    photo: null as Pending<string>,
+    overline: 'Meet the founder',
+    question: 'What is the best way to make someone feel at home, when they are far from home?',
+    paragraphs: [
+      'That is the question The Loom Stay grew out of. Our answer is simple: warm light, soft corners and a little care in the small things, so that from the moment you arrive you can put your bag down and let your shoulders drop.',
+      'We want every guest to feel comfortable and as relaxed as they can be — like you have come home, not just checked in.',
+    ],
+    cta: 'Chat with Avik on WhatsApp',
+  },
+
   notice: {
     enabled: true,
     text: 'Our website is still being made.',

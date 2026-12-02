@@ -30,6 +30,7 @@ function jsonLd(siteUrl: string) {
     },
   };
 
+  if (stayloom.founder.enabled) data.founder = { '@type': 'Person', name: stayloom.founder.name, jobTitle: stayloom.founder.role };
   if (contact.phone) data.telephone = contact.phone.replace(/\s+/g, '');
   if (contact.email) data.email = contact.email;
   if (contact.mapUrl) data.hasMap = contact.mapUrl;

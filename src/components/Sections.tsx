@@ -290,6 +290,55 @@ export function About() {
   );
 }
 
+export function Founder() {
+  const { founder, contact, brand } = stayloom;
+
+  if (!founder.enabled) return null;
+
+  const initials = founder.name
+    .split(/\s+/)
+    .map((part) => part[0])
+    .join('')
+    .slice(0, 2)
+    .toUpperCase();
+  const firstName = founder.name.split(/\s+/)[0];
+
+  return (
+    <section aria-labelledby="founder-title" className="founder" id="founder">
+      <div className="founder-inner">
+        <div className="founder-media reveal">
+          <span aria-hidden="true" className="founder-block" />
+          {founder.photo ? (
+            <Photo alt={`${founder.name}, founder of ${brand.name}`} className="founder-photo" src={founder.photo} tone="sand" />
+          ) : (
+            <div aria-hidden="true" className="founder-photo founder-monogram">
+              <span>{initials}</span>
+            </div>
+          )}
+        </div>
+        <div className="founder-copy reveal">
+          <p className="overline">{founder.overline}</p>
+          <h2 id="founder-title">{founder.name}</h2>
+          <p className="founder-role">{founder.role}</p>
+          <span aria-hidden="true" className="founder-rule" />
+          <blockquote className="founder-question">“{founder.question}”</blockquote>
+          {founder.paragraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+          <a
+            className="btn btn-primary"
+            href={createWhatsAppLink(`Hi ${firstName}, I'd like to know more about ${brand.name}.`, contact.whatsapp)}
+            rel="noreferrer"
+            target="_blank"
+          >
+            {founder.cta}
+          </a>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export function Moments() {
   if (stayloom.moments.length === 0) return null;
 

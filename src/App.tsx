@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { BookingDialog } from './booking/BookingDialog';
 import { Header } from './components/Header';
-import { About, Faq, Footer, Gallery, Hero, Intro, MobileBookBar, Moments, Offers, SiteNotice, TheStay } from './components/Sections';
+import { About, Faq, Footer, Gallery, Founder, Hero, Intro, MobileBookBar, Moments, Offers, SiteNotice, TheStay } from './components/Sections';
 
 /** Gentle fade/slide-in for anything with .reveal (skipped entirely for reduced-motion users via CSS). */
 function useReveal() {
@@ -48,6 +48,7 @@ export default function App() {
         <TheStay />
         <Gallery />
         <About />
+        <Founder />
         <Moments />
         <Faq />
       </main>
