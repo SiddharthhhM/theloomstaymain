@@ -189,7 +189,9 @@ export function TheStay() {
               </div>
               <div className="room-body">
                 <h3>{name}</h3>
-                <p className={room.description ? 'room-text' : 'room-text is-pending'}>{room.description ?? pending}</p>
+                {(room.description || !room.image) && (
+                  <p className={room.description ? 'room-text' : 'room-text is-pending'}>{room.description ?? pending}</p>
+                )}
                 <ul className="room-meta">
                   <li>Up to {rules.maxGuestsPerRoom} guests</li>
                   <li>{room.price ?? 'Rate on request'}</li>

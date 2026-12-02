@@ -43,8 +43,8 @@ export type GalleryItem = {
 
 /** Compressed photographs per room (first = cover). Rooms 3–6 are still PENDING. */
 const roomPhotos: string[][] = [
-  ['/images/rooms/room-01-1.webp', '/images/rooms/room-01-2.webp', '/images/rooms/room-01-3.webp'],
-  ['/images/rooms/room-02-1.webp'],
+  ['/images/rooms/room-01-1.webp', '/images/rooms/room-01-2.webp', '/images/rooms/room-01-3.webp', '/images/rooms/room-01-4.webp'],
+  ['/images/rooms/room-02-1.webp', '/images/rooms/room-02-2.webp'],
 ];
 
 export const stayloom = {
