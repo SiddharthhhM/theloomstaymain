@@ -13,7 +13,7 @@ npm test         # booking-rule tests
 npm run build    # production build in dist/ (static site, ready for Cloudflare Pages)
 ```
 
-## Deploy on Cloudflare Pages
+## Deploy on Cloudflare                                        Pages
 
 Live address: **https://www.theloomstay.com** (set in `src/config/stayloom.ts` → `seo.siteUrl`).
 
