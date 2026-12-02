@@ -107,9 +107,9 @@ export const stayloom = {
     role: 'Founder and host',
     photo: '/images/founder-avik.webp' as Pending<string>,
     overline: 'Meet the founder',
-    question: 'What is the best way to make someone feel at home, when they are far from home?',
+    question: 'Not just another pretty stay, but a thoughtfully hosted home designed by putting ourselves in a traveler’s shoes.',
     paragraphs: [
-      'That is the question The Loom Stay grew out of. Our answer is simple: warm light, soft corners and a little care in the small things, so that from the moment you arrive you can put your bag down and let your shoulders drop.',
+      'It all began with one question: what is the best way to make someone feel at home, when they are far from home? Our answer is simple: warm light, soft corners and a little care in the small things, so that from the moment you arrive you can put your bag down and let your shoulders drop.',
       'We want every guest to feel comfortable and as relaxed as they can be — like you have come home, not just checked in.',
     ],
     cta: 'Chat with Avik on WhatsApp',
